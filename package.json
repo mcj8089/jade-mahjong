@@ -1,0 +1,6 @@
+{
+  "name": "jade-mahjong",
+  "private": true,
+  "type": "module",
+  "description": "JADE MAHJONG (云玉麻将): moonlit mahjong solitaire on a 1280x720 landscape Canvas — original-asset rebuild (ES Modules, 2D Canvas). Dev: 一键启动.bat (port 8390)."
+}

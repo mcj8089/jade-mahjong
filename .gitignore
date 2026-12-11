@@ -1,0 +1,20 @@
+# 开发过程 / 构建 / 投放产物（不参与分发）
+.analysis/
+.art/
+tools/
+docs/
+dist/
+marketing/
+raw/
+sdk/
+media/
+node_modules/
+__pycache__/
+.cache/
+*.gif
+*.bat
+SEO.txt
+SEO.TXT
+Thumbs.db
+.DS_Store
+desktop.ini
